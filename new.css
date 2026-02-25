@@ -1,0 +1,32 @@
+
+.timeline {
+    margin: 50px;
+    border-left: 3px solid gray;
+    padding-left: 20px;
+}
+
+.step {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.step::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background: gray;
+    border-radius: 50%;
+    position: absolute;
+    left: -28px;
+    top: 5px;
+}
+
+/* completed */
+.completed::before {
+    background: green;
+}
+
+/* active */
+.active::before {
+    background: orange;
+}
